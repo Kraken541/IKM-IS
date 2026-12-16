@@ -1,0 +1,37 @@
+{
+  "source_sha256": "38608249125de795a50a352c8cba7ccb4ee79d6a379628f6d100921faa6de14e",
+  "raw_rows": 11127,
+  "raw_columns": 12,
+  "repaired_rows": [
+    {
+      "line": 3350,
+      "bookID": "12224",
+      "authors": "Sam Bass Warner, Jr./Sam B. Warner"
+    },
+    {
+      "line": 4704,
+      "bookID": "16914",
+      "authors": "David E. Smith (Turgon of TheOneRing.net, one of the founding members of this Tolkien website)/Verlyn Flieger/Turgon (=David E. Smith)"
+    },
+    {
+      "line": 5879,
+      "bookID": "22128",
+      "authors": "James Wesley, Rawles"
+    },
+    {
+      "line": 8981,
+      "bookID": "34889",
+      "authors": "Brown, Son & Ferguson"
+    }
+  ],
+  "dropped_invalid_target": 81,
+  "duplicate_ids_removed": 0,
+  "usable_rows": 11046,
+  "groups": 10195,
+  "missing_pages": 75,
+  "missing_year": 2,
+  "year_min": 1900.0,
+  "year_max": 2020.0,
+  "rating_mean": 3.9431341662140142,
+  "rating_std": 0.2952130067341431
+}

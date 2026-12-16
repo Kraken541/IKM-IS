@@ -1,0 +1,9 @@
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+joblib==1.5.2
+matplotlib==3.10.7
+gradio==5.49.1
+pytest==8.4.2
+socksio==1.0.0
